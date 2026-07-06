@@ -1,0 +1,3 @@
+Hello world
+This is Day 5 of Python
+Learning file handling
